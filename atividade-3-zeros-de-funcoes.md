@@ -1,4 +1,4 @@
-# 03 · Zeros de Funções — Atividade Prática 3
+# Atividade 3 · Zeros de Funções
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1j_dZqqEsJP3IxCApKYtOnwGo2HL0v-Yt)
 
@@ -28,4 +28,4 @@ O relatório original está em [`atividade-3-zeros-de-funcoes.html`](atividade-3
 - **Secante** ficou próxima de Newton (4 a 6 iterações) sem precisar da derivada.
 - **Bisseção** sempre convergiu, mas foi a mais lenta (20 iterações), pois reduz o intervalo pela metade a cada passo.
 
-[⬅️ Voltar ao início](../README.md)
+[⬅️ Voltar ao início](README.md)
