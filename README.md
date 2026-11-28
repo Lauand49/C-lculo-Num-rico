@@ -16,68 +16,24 @@
 
 ---
 
-## 📚 Sumário
+## 📚 Atividades
 
-| # | Tema | Conteúdo |
-|:-:|------|----------|
-| 01 | [Erros Numéricos](#01--erros-numéricos) | Truncamento, arredondamento, propagação de erros, `float32` × `float64` |
-| 02 | [Estabilidade Numérica](#02--estabilidade-numérica) | Difusão / escoamento de Couette, critério de estabilidade |
-| 03 | [Zeros de Funções](#03--zeros-de-funções) | Bisseção, Newton-Raphson, Secante |
-| 04 | [Sistemas Lineares](#04--sistemas-lineares) | Eliminação de Gauss, Gauss-Seidel |
-| 05 | [Interpolação](#05--interpolação) | Polinômio interpolador, Lagrange, Chebyshev, splines |
-
----
-
-## 01 · Erros Numéricos
-
-📁 [`01-erros-numericos/`](01-erros-numericos)
-
-| Arquivo | Descrição | Abrir |
-|---------|-----------|:-----:|
-| [`atividade-1-erros-numericos.ipynb`](01-erros-numericos/atividade-1-erros-numericos.ipynb) | Erro absoluto, relativo e percentual; truncamento × arredondamento; medidas de pressão arterial; vazão de Hagen-Poiseuille e nanocateter com `float32` × `float64` | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/01-erros-numericos/atividade-1-erros-numericos.ipynb) |
-
-## 02 · Estabilidade Numérica
-
-📁 [`02-estabilidade-numerica/`](02-estabilidade-numerica)
-
-| Arquivo | Descrição | Abrir |
-|---------|-----------|:-----:|
-| [`atividade-2-estabilidade-difusao.ipynb`](02-estabilidade-numerica/atividade-2-estabilidade-difusao.ipynb) | Simulação explícita da difusão de velocidade, critério $r = \nu\,\Delta t/\Delta y^2 \le 1/2$, efeito do refinamento da malha e comparação com o perfil analítico de Couette | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/02-estabilidade-numerica/atividade-2-estabilidade-difusao.ipynb) |
-
-## 03 · Zeros de Funções
-
-📁 [`03-zeros-de-funcoes/`](03-zeros-de-funcoes)
-
-| Arquivo | Descrição | Abrir |
-|---------|-----------|:-----:|
-| [`README.md`](03-zeros-de-funcoes/README.md) | Tabela de resultados dos métodos da Bisseção, Newton e Secante para quatro funções | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1j_dZqqEsJP3IxCApKYtOnwGo2HL0v-Yt) |
-| [`atividade-3-zeros-de-funcoes.html`](03-zeros-de-funcoes/atividade-3-zeros-de-funcoes.html) | Relatório original (Mathcha) | — |
-
-## 04 · Sistemas Lineares
-
-📁 [`04-sistemas-lineares/`](04-sistemas-lineares)
-
-| Arquivo | Descrição | Abrir |
-|---------|-----------|:-----:|
-| [`atividade-sistemas-lineares.ipynb`](04-sistemas-lineares/atividade-sistemas-lineares.ipynb) | Forma matricial $Ax=b$, classificação de sistemas, eliminação de Gauss em Python e modelo de balanço térmico | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/04-sistemas-lineares/atividade-sistemas-lineares.ipynb) |
-| [`animacao-eliminacao-de-gauss.ipynb`](04-sistemas-lineares/animacao-eliminacao-de-gauss.ipynb) | GIF animado da eliminação de Gauss, com visualização dos planos em 3D | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/04-sistemas-lineares/animacao-eliminacao-de-gauss.ipynb) |
-| [`gauss-seidel.ipynb`](04-sistemas-lineares/gauss-seidel.ipynb) | Método iterativo de Gauss-Seidel, tabela de iterações e gráfico de convergência | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/04-sistemas-lineares/gauss-seidel.ipynb) |
-| [`gauss-seidel-resolucao-manual.pdf`](04-sistemas-lineares/gauss-seidel-resolucao-manual.pdf) | Resolução manual: forma matricial, dominância diagonal e primeiras iterações | — |
-
-## 05 · Interpolação
-
-📁 [`05-interpolacao/`](05-interpolacao)
-
-| Arquivo | Descrição | Abrir |
-|---------|-----------|:-----:|
-| [`atividade-interpolacao-polinomial.ipynb`](05-interpolacao/atividade-interpolacao-polinomial.ipynb) | Atividade guiada: interpolação × extrapolação, construção e validação do polinômio interpolador | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/05-interpolacao/atividade-interpolacao-polinomial.ipynb) |
-| [`interpolacao-erros-sensores.ipynb`](05-interpolacao/interpolacao-erros-sensores.ipynb) | Perfil de temperatura: Lagrange com nós equiespaçados × Chebyshev × spline cúbica, erro × N e sensores ruidosos | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/05-interpolacao/interpolacao-erros-sensores.ipynb) |
+| # | Atividade | Descrição | Abrir |
+|:-:|-----------|-----------|:-----:|
+| 1 | [**Erros Numéricos**](atividade-1-erros-numericos.ipynb) | Erro absoluto, relativo e percentual; truncamento × arredondamento; medidas de pressão arterial; vazão de Hagen-Poiseuille e nanocateter com `float32` × `float64` | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/atividade-1-erros-numericos.ipynb) |
+| 2 | [**Estabilidade Numérica**](atividade-2-estabilidade-difusao.ipynb) | Simulação explícita da difusão de velocidade, critério $r = \nu\,\Delta t/\Delta y^2 \le 1/2$, refinamento da malha e perfil analítico de Couette | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/atividade-2-estabilidade-difusao.ipynb) |
+| 3 | [**Zeros de Funções**](atividade-3-zeros-de-funcoes.md) | Bisseção, Newton-Raphson e Secante aplicados a quatro funções · [relatório original (HTML)](atividade-3-zeros-de-funcoes.html) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1j_dZqqEsJP3IxCApKYtOnwGo2HL0v-Yt) |
+| 4 | [**Animação da Eliminação de Gauss**](atividade-4-animacao-eliminacao-de-gauss.ipynb) | GIF animado da eliminação de Gauss, com visualização dos planos em 3D | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/atividade-4-animacao-eliminacao-de-gauss.ipynb) |
+| 5 | [**Sistemas Lineares**](atividade-5-sistemas-lineares.ipynb) | Forma matricial $Ax=b$, classificação de sistemas, eliminação de Gauss em Python e modelo de balanço térmico | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/atividade-5-sistemas-lineares.ipynb) |
+| 6 | [**Gauss-Seidel**](atividade-6-gauss-seidel.ipynb) | Método iterativo de Gauss-Seidel, tabela de iterações e convergência · [resolução manual (PDF)](atividade-6-gauss-seidel-resolucao-manual.pdf) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/atividade-6-gauss-seidel.ipynb) |
+| 7 | [**Interpolação Polinomial**](atividade-7-interpolacao-polinomial.ipynb) | Atividade guiada: interpolação × extrapolação, construção e validação do polinômio interpolador | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/atividade-7-interpolacao-polinomial.ipynb) |
+| 8 | [**Interpolação e Erros**](atividade-8-interpolacao-erros-sensores.ipynb) | Perfil de temperatura: Lagrange equiespaçado × Chebyshev × spline cúbica, erro × N e sensores ruidosos | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Lauand49/C-lculo-Num-rico/blob/main/atividade-8-interpolacao-erros-sensores.ipynb) |
 
 ---
 
 ## 🚀 Como executar
 
-**No Google Colab (recomendado):** clique no botão <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" height="16"/> ao lado de qualquer notebook.
+**No Google Colab (recomendado):** clique no botão <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" height="16"/> ao lado de qualquer atividade.
 
 **Localmente:**
 
@@ -94,20 +50,15 @@ jupyter notebook
 
 ```text
 .
-├── 01-erros-numericos/
-│   └── atividade-1-erros-numericos.ipynb
-├── 02-estabilidade-numerica/
-│   └── atividade-2-estabilidade-difusao.ipynb
-├── 03-zeros-de-funcoes/
-│   ├── README.md
-│   └── atividade-3-zeros-de-funcoes.html
-├── 04-sistemas-lineares/
-│   ├── atividade-sistemas-lineares.ipynb
-│   ├── animacao-eliminacao-de-gauss.ipynb
-│   ├── gauss-seidel.ipynb
-│   └── gauss-seidel-resolucao-manual.pdf
-├── 05-interpolacao/
-│   ├── atividade-interpolacao-polinomial.ipynb
-│   └── interpolacao-erros-sensores.ipynb
+├── atividade-1-erros-numericos.ipynb
+├── atividade-2-estabilidade-difusao.ipynb
+├── atividade-3-zeros-de-funcoes.md
+├── atividade-3-zeros-de-funcoes.html
+├── atividade-4-animacao-eliminacao-de-gauss.ipynb
+├── atividade-5-sistemas-lineares.ipynb
+├── atividade-6-gauss-seidel.ipynb
+├── atividade-6-gauss-seidel-resolucao-manual.pdf
+├── atividade-7-interpolacao-polinomial.ipynb
+├── atividade-8-interpolacao-erros-sensores.ipynb
 └── README.md
 ```
