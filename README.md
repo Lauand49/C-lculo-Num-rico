@@ -16,6 +16,26 @@
 
 ---
 
+## 📝 Minha literatura matemática
+
+Nem só de números vive o Cálculo Numérico. Este poema usa os termos da subtração — minuendo, subtraendo e resto — para falar de uma desilusão amorosa.
+
+<div align="center">
+
+### Subtração
+
+Minuendo:
+eu me doendo
+Subtraendo:
+tu me traindo.
+Resto eu:
+indiferença...
+*— Saulo Pessato*
+
+</div>
+
+---
+
 ## 📚 Atividades
 
 | # | Atividade | Descrição | Abrir |
